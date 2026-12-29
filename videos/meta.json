@@ -1,0 +1,128 @@
+[
+ {
+  "id": "start",
+  "lang": "fr",
+  "file": "01 - Bien démarrer",
+  "title": "Boost pour Shopify : bien démarrer (installation, thème, Analytics)",
+  "desc": "Installez Boost, allumez vos premiers modules, activez l’app dans votre thème Shopify et suivez vos premiers résultats.\n\nAu programme\n0:00 Suivez l’assistant\n0:21 Allumez vos modules\n0:32 Mettez Boost en ligne\n0:46 Votre boutique, avec Boost\n1:01 Mesurez avec Analytics\n1:14 Bon à savoir\n\nBon à savoir\n• L’activation dans le thème est indispensable : sans elle, aucun module ne s’affiche.\n• Nouveau thème ? Réactivez Boost dans son éditeur.\n• Analytics compte les commandes passées après un clic sur un module.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "start",
+  "lang": "en",
+  "file": "01 - Get started",
+  "title": "Boost for Shopify: get started (setup, theme, Analytics)",
+  "desc": "Install Boost, turn on your first modules, enable the app in your Shopify theme and follow your first results.\n\nIn this video\n0:00 Follow the assistant\n0:21 Turn on your modules\n0:32 Put Boost live\n0:46 Your store, with Boost\n1:01 Measure with Analytics\n1:14 Good to know\n\nGood to know\n• Enabling Boost in the theme is essential: without it, no module shows up.\n• New theme? Enable Boost again in its editor.\n• Analytics counts orders placed after a click on a module.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "avis",
+  "lang": "fr",
+  "file": "02 - Avis clients",
+  "title": "Avis clients sur Shopify avec Boost : collecter, importer, afficher",
+  "desc": "Activez le module Avis, importez les avis que vous avez déjà, publiez-les, réglez leur apparence et demandez un avis après la livraison.\n\nAu programme\n0:00 Activer le module\n0:16 Importer vos avis\n0:37 Publier\n0:51 Régler l’apparence\n1:03 Demander un avis\n1:15 Ce que voit votre client\n1:36 Bon à savoir\n\nBon à savoir\n• Un avis importé garde sa note et son auteur, et la boutique indique qu’il vient d’une autre source.\n• Vous pouvez répondre publiquement à chaque avis.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "avis",
+  "lang": "en",
+  "file": "02 - Customer reviews",
+  "title": "Customer reviews on Shopify with Boost: collect, import, display",
+  "desc": "Turn on the Reviews module, import the reviews you already have, publish them, style them and ask for a review after delivery.\n\nIn this video\n0:00 Turn on the module\n0:16 Import your reviews\n0:37 Publish\n0:51 Style your reviews\n1:03 Ask for a review\n1:15 What your customer sees\n1:36 Good to know\n\nGood to know\n• An imported review keeps its rating and author, and your store says it comes from another source.\n• You can reply publicly to every review.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "trust",
+  "lang": "fr",
+  "file": "03 - Badges de confiance et barre d’annonce",
+  "title": "Badges de confiance et barre d’annonce sur Shopify avec Boost",
+  "desc": "Choisissez vos badges, leur style et leur place sur la fiche produit, puis affichez une barre d’annonce qui suit le panier du client.\n\nAu programme\n0:00 Choisissez vos badges\n0:21 Choisissez le style et la place\n0:38 Affichez votre annonce\n0:58 Ce que voit votre client\n1:24 Bon à savoir\n\nBon à savoir\n• N’affichez que les promesses que vous tenez vraiment.\n• La barre annonce la livraison offerte : créez aussi le tarif gratuit dans Shopify, au même montant.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "trust",
+  "lang": "en",
+  "file": "03 - Trust badges and announcement bar",
+  "title": "Trust badges and announcement bar on Shopify with Boost",
+  "desc": "Pick your badges, their style and their spot on the product page, then show an announcement bar that follows each customer’s cart.\n\nIn this video\n0:00 Pick your badges\n0:21 Choose the look and the spot\n0:38 Show your announcement\n0:58 What your customer sees\n1:24 Good to know\n\nGood to know\n• Only show promises you really keep.\n• The bar announces free shipping: also create the free rate in Shopify, at the same amount.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "sell",
+  "lang": "fr",
+  "file": "04 - Vendre plus par panier",
+  "title": "Upsell, produits liés, favoris et barre d’achat sur Shopify avec Boost",
+  "desc": "Cinq modules pour donner envie d’aller plus loin : Upsell, Related Products, Recently Viewed, Wishlist et Sticky Cart. Les réglages, puis ce que voit le client.\n\nAu programme\n0:00 Upsell : une offre au panier\n0:32 Related Products : suggestions\n1:09 Wishlist : les favoris\n1:19 Sticky Cart : la barre d’achat\n1:44 Bon à savoir\n\nBon à savoir\n• Activez un module à la fois et regardez l’effet dans Analytics.\n• L’upsell propose le produit à son prix normal.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "sell",
+  "lang": "en",
+  "file": "04 - Sell more per cart",
+  "title": "Upsell, related products, wishlist and sticky cart on Shopify with Boost",
+  "desc": "Five modules that give customers a reason to go further: Upsell, Related Products, Recently Viewed, Wishlist and Sticky Cart. The settings, then what the customer sees.\n\nIn this video\n0:00 Upsell: an offer at the cart\n0:32 Related Products: suggestions\n1:09 Wishlist: favorites\n1:19 Sticky Cart: the buy bar\n1:44 Good to know\n\nGood to know\n• Turn on one module at a time and watch the effect in Analytics.\n• The upsell offers the product at its normal price.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "bundles",
+  "lang": "fr",
+  "file": "05 - Bundles et BOGO",
+  "title": "Packs, remises par quantité et « 1 acheté, 1 offert » sur Shopify avec Boost",
+  "desc": "Créez un pack à prix réduit, une remise par quantité et une offre « 1 acheté, 1 offert », puis voyez le résultat dans la boutique.\n\nAu programme\n0:00 Créez un pack à prix réduit\n0:37 Récompensez les quantités\n1:01 1 acheté, 1 offert\n1:18 Habillez votre badge\n1:38 Bon à savoir\n\nBon à savoir\n• La remise est une vraie réduction Shopify : le prix affiché est le prix payé.\n• N’utilisez pas un BOGO et une remise par quantité sur le même produit.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "bundles",
+  "lang": "en",
+  "file": "05 - Bundles and BOGO",
+  "title": "Bundles, quantity discounts and BOGO on Shopify with Boost",
+  "desc": "Create a discounted pack, a quantity discount and a buy one, get one free offer, then see the result in your store.\n\nIn this video\n0:00 Create a discounted pack\n0:37 Reward bigger quantities\n1:01 Buy one, get one free\n1:18 Style your badge\n1:38 Good to know\n\nGood to know\n• The discount is a real Shopify discount: the price shown is the price paid.\n• Don’t use a BOGO and a quantity discount on the same product.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "orders",
+  "lang": "fr",
+  "file": "06 - Suivi de commande et factures",
+  "title": "Suivi de commande et factures automatiques sur Shopify avec Boost",
+  "desc": "Créez votre page de suivi à votre image, repérez les colis en retard, puis préparez des factures envoyées au client en PDF.\n\nAu programme\n0:00 Créez votre page de suivi\n0:17 Mettez-la à votre image\n0:32 Amenez-y vos clients\n0:43 Côté client\n0:54 Repérez les colis en retard\n1:04 Préparez vos factures\n1:22 Laissez Boost les envoyer\n1:48 Bon à savoir\n\nBon à savoir\n• « Mes colis » montre les commandes des 60 derniers jours.\n• Pas de TVA ? Écrivez la mention d’exonération dans les mentions légales de la facture.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "orders",
+  "lang": "en",
+  "file": "06 - Order tracking and invoices",
+  "title": "Order tracking and automatic invoices on Shopify with Boost",
+  "desc": "Create a tracking page that looks like you, spot late parcels, then set up invoices sent to the customer as a PDF.\n\nIn this video\n0:00 Create your tracking page\n0:17 Make it look like you\n0:32 Bring customers there\n0:43 What customers see\n0:54 Spot late parcels\n1:04 Set up your invoices\n1:22 Let Boost send them\n1:48 Good to know\n\nGood to know\n• “My parcels” shows orders from the last 60 days.\n• No VAT? Write the exemption wording in the invoice’s legal notice.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "mail",
+  "lang": "fr",
+  "file": "07 - Boost Mail et e-book cadeau",
+  "title": "E-mails de commande, relances et e-book cadeau sur Shopify avec Boost",
+  "desc": "Habillez les e-mails de commande de Shopify, allumez les e-mails automatiques de Boost et offrez un e-book après l’achat.\n\nAu programme\n0:00 Choisissez votre style\n0:17 Installez-les dans Shopify\n0:43 Allumez les e-mails automatiques\n0:54 Faites revenir vos clients\n1:08 Offrez un e-book\n1:19 Qui le reçoit ?\n1:32 Bon à savoir\n\nBon à savoir\n• Les modèles se collent dans l’éditeur d’e-mails de Shopify, qui les envoie ensuite tout seul.\n• Envoyez-vous un test avant d’allumer un scénario.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "mail",
+  "lang": "en",
+  "file": "07 - Boost Mail and gift e-book",
+  "title": "Order emails, win-back emails and gift e-book on Shopify with Boost",
+  "desc": "Dress up Shopify’s order emails, turn on Boost’s automated emails and give away an e-book after purchase.\n\nIn this video\n0:00 Pick your style\n0:17 Install them in Shopify\n0:43 Turn on automated emails\n0:54 Bring customers back\n1:08 Give away an e-book\n1:19 Who gets it?\n1:32 Good to know\n\nGood to know\n• Templates are pasted into Shopify’s email editor, which then sends them on its own.\n• Send yourself a test before turning on a scenario.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "sms",
+  "lang": "fr",
+  "file": "08 - Boost SMS",
+  "title": "SMS sur Shopify avec Boost : paniers abandonnés, suivi, campagnes",
+  "desc": "Rechargez votre solde, relancez les paniers abandonnés, prévenez de l’expédition et programmez une campagne par SMS.\n\nAu programme\n0:00 Rechargez votre solde\n0:17 Relancez les paniers abandonnés\n0:31 Rassurez après la commande\n0:50 Lancez une campagne\n1:01 Testez avant tout\n\nBon à savoir\n• Pour l’instant, les SMS partent vers les mobiles français.\n• Les SMS publicitaires demandent l’accord du client et portent la mention STOP.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "sms",
+  "lang": "en",
+  "file": "08 - Boost SMS",
+  "title": "SMS on Shopify with Boost: abandoned carts, updates, campaigns",
+  "desc": "Top up your balance, bring back abandoned carts, announce shipping and schedule a text campaign.\n\nIn this video\n0:00 Top up your balance\n0:17 Bring back abandoned carts\n0:31 Reassure after the order\n0:50 Launch a campaign\n1:01 Test it first\n\nGood to know\n• For now, texts are only sent to French mobile numbers.\n• Marketing texts require the customer’s consent and include the STOP wording.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "suppliers",
+  "lang": "fr",
+  "file": "09 - Fournisseurs",
+  "title": "AliExpress et CJdropshipping sur Shopify avec Boost : importer, lier, commander",
+  "desc": "Connectez vos comptes, préparez une fiche, liez vos produits à leur fournisseur et envoyez vos commandes en une fois.\n\nAu programme\n0:00 Connectez vos comptes\n0:18 Ajoutez un produit\n0:47 Liez vos produits existants\n1:01 Commandez en une fois\n1:15 Bon à savoir\n\nBon à savoir\n• Boost crée les commandes, vous les payez vous-même chez le fournisseur.\n• Vérifiez que vous avez le droit d’utiliser les photos et les textes avant de publier.\n\nBoost sur le Shopify App Store : https://apps.shopify.com/boost-4\nBesoin d’aide ? support@boostapp.dev\n\nLa boutique « Maison Lune », ses clients et ses chiffres sont fictifs. Musique originale.\n#Shopify #Boost #Ecommerce"
+ },
+ {
+  "id": "suppliers",
+  "lang": "en",
+  "file": "09 - Suppliers",
+  "title": "AliExpress and CJdropshipping on Shopify with Boost: import, link, order",
+  "desc": "Connect your accounts, prepare a listing, link your products to their supplier and send your orders in one go.\n\nIn this video\n0:00 Connect your accounts\n0:18 Add a product\n0:47 Link your existing products\n1:01 Order everything at once\n1:15 Good to know\n\nGood to know\n• Boost creates the orders, you pay for them yourself at the supplier.\n• Make sure you have the right to use photos and text before publishing.\n\nBoost on the Shopify App Store: https://apps.shopify.com/boost-4\nNeed help? support@boostapp.dev\n\nThe “Maison Lune” store, its customers and its figures are fictional. Original music.\n#Shopify #Boost #Ecommerce"
+ }
+]
